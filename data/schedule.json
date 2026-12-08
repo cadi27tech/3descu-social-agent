@@ -3846,5 +3846,418 @@
       "Aisle of enclosed industrial FDM 3D printers on two levels in the 3Descu factory in Targu Jiu, Romania."
     ],
     "draft": false
+  },
+  {
+    "id": "q4w51-mon-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2026-12-14T10:00:00.000Z",
+    "local": "2026-12-14 11:00 Europe/Berlin",
+    "caption": "Planning next year's parts? See the factory first.\n\nBook a free 15-minute call and ask anything about material, tolerance, lead time or price. No commitment.\n\nInstant quote: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w49-tue\n\nBook a free 15-minute call: https://3descu.zohobookings.eu/#/263284000000037050\n\n#3DPrinting #Manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/v5.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "title": "See this factory before you order",
+    "draft": false
+  },
+  {
+    "id": "q4w51-mon-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2026-12-14T10:30:00.000Z",
+    "local": "2026-12-14 11:30 Europe/Berlin",
+    "caption": "Planning next year's parts? See the factory first.\n\nBook a free 15-minute call and ask anything about material, tolerance, lead time or price. No commitment.\n\nInstant quote and a free 15-minute call: links in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/v5.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w50-thu-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2026-12-10T10:30:00.000Z",
+    "local": "2026-12-10 11:30 Europe/Berlin",
+    "caption": "What 2500+ parts a week looks like up close.\n\nBatches on the plate, print heads at work, identical parts in a row. This is the part of the factory most suppliers never show.\n\nInstant quote: link in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "carousel",
+    "media": [
+      "gfx/45/0021.jpg",
+      "gfx/45/0022.jpg",
+      "gfx/45/IMG_4741.jpg",
+      "gfx/45/0011.jpg",
+      "gfx/45/0010.jpg"
+    ],
+    "alt": [
+      "A batch of about twenty identical white printed parts on one build plate with the print head behind.",
+      "A print head moving over a batch of identical white parts on the build plate.",
+      "A row of identical small black printed parts on a textured build plate, lit from the side.",
+      "A macro shot of a print head over grey ring-shaped parts with a very shallow focus.",
+      "A macro shot of a nozzle laying down plastic for a ring-shaped part under purple light."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w50-sat-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2026-12-12T10:00:00.000Z",
+    "local": "2026-12-12 11:00 Europe/Berlin",
+    "caption": "Your design is confidential before we see a single line of it.\n\nMutual NDA on request, ours or yours, signed fast once the text is agreed.\n\nFiles are encrypted in transit and at rest in EU storage, and deleted automatically 90 days after upload.\n\nInstant quote: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w41-thu\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/s2-nda.jpg"
+    ],
+    "alt": [
+      "Dark 3Descu brand card with the heading \"Mutual NDA, on request.\" and the line \"Your drawing stays yours. Mutual NDA on request, ours or yours, signed fast once the text is agreed.\""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w51-thu-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2026-12-17T10:30:00.000Z",
+    "local": "2026-12-17 11:30 Europe/Berlin",
+    "caption": "After the price: who you deal with.\n\nA person replies the same business day. Photos at any production stage on request. Dimensional QC report on request, free on orders over €500. Nothing is charged before you accept the offer.\n\nInstant quote: link in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "carousel",
+    "media": [
+      "gfx/s6-reply.jpg",
+      "gfx/q1-qc.jpg",
+      "gfx/w4-accept.jpg"
+    ],
+    "alt": [
+      "Dark 3Descu brand card with the heading \"A person replies the same business day.\" and the line \"The people who run the machines answer. Prefer to talk first? Book a free 15-minute call.\"",
+      "Dark 3Descu brand card with the heading \"QC report on request.\" and the line \"Dimensional QC report on request, free on orders over €500. Photos at any production stage on request.\"",
+      "Dark 3Descu brand card with the heading \"Accept, then we print.\" and the line \"No account. Nothing is charged before you accept the offer. A person replies the same business day.\""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w51-sat-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2026-12-19T10:00:00.000Z",
+    "local": "2026-12-19 11:00 Europe/Berlin",
+    "caption": "Ten parts, a hundred, a thousand: where printing stops making sense.\n\nA mould has a fixed cost that only pays back over volume. Printing has no tooling, so small batches, bridge production and design changes between batches cost nothing extra to set up.\n\nThe guide walks through where the crossover usually sits and what moves it.\n\nRead the guide: https://www.3descu.com/post/small-batch-3d-printing-vs-injection-moulding?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w48-thu\n\nPrice your part: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w48-thu\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/0012.jpg"
+    ],
+    "alt": [
+      "A print head working over a row of grey ring-shaped parts, shot close with a shallow focus."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-wed-story",
+    "channel": "story",
+    "mode": "auto",
+    "publish_at": "2027-01-06T11:00:00.000Z",
+    "local": "2027-01-06 12:00 Europe/Berlin",
+    "caption": "Production runs 7 days a week.",
+    "media_type": "story",
+    "media": [
+      "gfx/story/p2-seven-days.jpg"
+    ],
+    "alt": [
+      "Dark 3Descu brand card with the heading \"7 days a week.\" and the line \"Production runs 7 days a week; small orders can be printed in as little as one day. Your delivery date is shown with the quote.\""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-wed-story",
+    "channel": "story",
+    "mode": "auto",
+    "publish_at": "2027-01-13T11:00:00.000Z",
+    "local": "2027-01-13 12:00 Europe/Berlin",
+    "caption": "Our factory floor, Targu-Jiu.",
+    "media_type": "story",
+    "media": [
+      "gfx/916/NEW-0006.jpg"
+    ],
+    "alt": [
+      "A row of enclosed 3D printers on the lower tier of a bench, photographed in portrait along the aisle."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-mon-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-04T10:00:00.000Z",
+    "local": "2027-01-04 11:00 Europe/Berlin",
+    "caption": "One of the largest 3D printing factories in Eastern Europe, seen from above.\n\n200+ printers on one floor in Targu-Jiu, Romania, running 7 days a week. 2500+ parts a week leave this building, under an ISO 9001:2015 certificate.\n\nFor a buyer, scale is not a slogan. It is capacity that is already standing when your order arrives.\n\nInstant quote: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w42-mon\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0028.jpg"
+    ],
+    "alt": [
+      "A high-angle view over a bench island of enclosed 3D printers on the production floor."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-mon-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-04T10:30:00.000Z",
+    "local": "2027-01-04 11:30 Europe/Berlin",
+    "caption": "One of the largest 3D printing factories in Eastern Europe, seen from above.\n\n200+ printers on one floor in Targu-Jiu, Romania, running 7 days a week. 2500+ parts a week leave this building, under an ISO 9001:2015 certificate.\n\nFor a buyer, scale is not a slogan. It is capacity that is already standing when your order arrives.\n\nInstant quote: link in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0028.jpg"
+    ],
+    "alt": [
+      "A high-angle view over a bench island of enclosed 3D printers on the production floor."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-tue-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-05T10:00:00.000Z",
+    "local": "2027-01-05 11:00 Europe/Berlin",
+    "caption": "It starts with one part. Then 10. Then 1,000.\nOne of the largest 3D printing factories in Eastern Europe, with 200+ printers. Same factory, same quality.\nGet your instant price: https://quote.3descu.com/applications/short-run-production\n\n#3DPrinting #Manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/explainer-v3-one-to-a-thousand.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-tue-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-05T10:30:00.000Z",
+    "local": "2027-01-05 11:30 Europe/Berlin",
+    "caption": "It starts with one part. Then 10. Then 1,000.\nOne of the largest 3D printing factories in Eastern Europe, with 200+ printers. Same factory, same quality.\nGet your instant price: link in bio.\n\n#3DPrinting #AdditiveManufacturing #Manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/explainer-v3-one-to-a-thousand.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-wed-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-06T10:00:00.000Z",
+    "local": "2027-01-06 11:00 Europe/Berlin",
+    "caption": "Why our engineering-grade line runs on enclosed printers.\n\nABS, ASA, polycarbonate and PC-ABS shrink as they cool. Printed in open air, a long flat part in any of them bows, and a cold draught across the part weakens the bond between layers. A closed chamber keeps the part warm and even while it builds.\n\nThat is the reason for our enclosed-chamber FDM line, two tiers of machines along the hall. Parts up to 300 x 300 x 300 mm get the speed and capacity of the full fleet. Larger parts take longer, and anything past our largest build volume is split at a designed joint and bonded.\n\nIt is one reason 200+ printers can turn out 2500+ parts a week without each order becoming an experiment.\n\nSee it live on a free 15-minute call: https://3descu.zohobookings.eu/#/263284000000037050\n\n#3DPrinting #Manufacturing #AdditiveManufacturing #Engineering",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0026.jpg"
+    ],
+    "alt": [
+      "Two tiers of enclosed 3D printers on a long bench in the bright 3Descu production hall."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-wed-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-06T10:30:00.000Z",
+    "local": "2027-01-06 11:30 Europe/Berlin",
+    "caption": "Why our engineering-grade line runs on enclosed printers.\n\nABS, ASA, polycarbonate and PC-ABS shrink as they cool. Printed in open air, a long flat part in any of them bows, and a cold draught across the part weakens the bond between layers. A closed chamber keeps the part warm and even while it builds.\n\nThat is the reason for our enclosed-chamber FDM line, two tiers of machines along the hall. Parts up to 300 x 300 x 300 mm get the speed and capacity of the full fleet. Larger parts take longer, and anything past our largest build volume is split at a designed joint and bonded.\n\nIt is one reason 200+ printers can turn out 2500+ parts a week without each order becoming an experiment.\n\nSee it live on a free 15-minute call: link in bio.\n\n#3dprinting #manufacturing #additivemanufacturing #engineering",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0026.jpg"
+    ],
+    "alt": [
+      "Two tiers of enclosed 3D printers on a long bench in the bright 3Descu production hall."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-thu-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-07T10:00:00.000Z",
+    "local": "2027-01-07 11:00 Europe/Berlin",
+    "caption": "Resin on the left, FDM behind it.\n\nOne factory for both processes: FDM for functional parts, SLA resin for fine detail. A person reviews every quote before an invoice is issued, including the process choice.\n\nInstant quote: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w48-fri\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/0035.jpg"
+    ],
+    "alt": [
+      "Resin 3D printers and a wash and cure station with FDM printers in the background."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-thu-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-07T10:30:00.000Z",
+    "local": "2027-01-07 11:30 Europe/Berlin",
+    "caption": "Resin on the left, FDM behind it.\n\nOne factory for both processes: FDM for functional parts, SLA resin for fine detail. A person reviews every quote before an invoice is issued, including the process choice.\n\nInstant quote: link in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/0035.jpg"
+    ],
+    "alt": [
+      "Resin 3D printers and a wash and cure station with FDM printers in the background."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-fri-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-08T10:00:00.000Z",
+    "local": "2027-01-08 11:00 Europe/Berlin",
+    "caption": "If a part arrives out of spec, this is the whole process.\n\nEvery order carries written terms for part conformity. A part that does not conform to the agreed specification is reprinted free of charge or refunded, under Article 5.5 of our manufacturing contract.\n\nTo start a claim, you email us photos of the part. You deal with the factory that printed it, so there is no intermediary in between to argue with.\n\nThree things keep a claim short, long before it is needed:\nCritical dimensions agreed in writing in the order confirmation, so the check runs against something both sides signed.\nPhotos at any production stage, free on request.\nA dimensional QC report, on request.\n\nThe same order can carry a mutual NDA, ours or yours, signed fast once the text is agreed. Files are encrypted in EU storage and deleted 90 days after upload.\n\nPrice a part: https://quote.3descu.com\n\n#Procurement #QualityAssurance #3DPrinting #SupplierManagement",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0021.jpg"
+    ],
+    "alt": [
+      "The end of a two-tier bench of enclosed 3D printers on the clean floor of the 3Descu factory."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w1-fri-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-08T10:30:00.000Z",
+    "local": "2027-01-08 11:30 Europe/Berlin",
+    "caption": "If a part arrives out of spec, this is the whole process.\n\nEvery order carries written terms for part conformity. A part that does not conform to the agreed specification is reprinted free of charge or refunded, under Article 5.5 of our manufacturing contract.\n\nTo start a claim, you email us photos of the part. You deal with the factory that printed it, so there is no intermediary in between to argue with.\n\nThree things keep a claim short, long before it is needed:\nCritical dimensions agreed in writing in the order confirmation, so the check runs against something both sides signed.\nPhotos at any production stage, free on request.\nA dimensional QC report, on request.\n\nThe same order can carry a mutual NDA, ours or yours, signed fast once the text is agreed. Files are encrypted in EU storage and deleted 90 days after upload.\n\nPrice a part: link in bio.\n\n#procurement #qualityassurance #3dprinting #suppliermanagement #manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/NEW-0021.jpg"
+    ],
+    "alt": [
+      "The end of a two-tier bench of enclosed 3D printers on the clean floor of the 3Descu factory."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-mon-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-11T10:00:00.000Z",
+    "local": "2027-01-11 11:00 Europe/Berlin",
+    "caption": "Inside the factory.\nOne of the largest 3D printing factories in Eastern Europe, with 200+ printers. 2,500+ orders, rated 4.7 / 5.\nGet your instant price: https://quote.3descu.com\n\n#3DPrinting #Manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/explainer-v6-inside-the-factory.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-mon-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-11T10:30:00.000Z",
+    "local": "2027-01-11 11:30 Europe/Berlin",
+    "caption": "Inside the factory.\nOne of the largest 3D printing factories in Eastern Europe, with 200+ printers. 2,500+ orders, rated 4.7 / 5.\nGet your instant price: link in bio.\n\n#3DPrinting #AdditiveManufacturing #Manufacturing",
+    "media_type": "reel",
+    "media": [
+      "video/explainer-v6-inside-the-factory.mp4"
+    ],
+    "alt": [
+      ""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-tue-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-12T10:00:00.000Z",
+    "local": "2027-01-12 11:00 Europe/Berlin",
+    "caption": "960+ parts, and no two printed from the same file.\n\nOne project on our floor was a set of more than 960 unique parts, each between 1.5 and 5 cm, each printed from its own file. No mould, no tooling, no minimum batch per design.\n\nThis is where printing beats every other process. A mould pays off when thousands of identical parts follow it. When every part is different, tooling never pays back, and a print farm can run hundreds of different files in parallel.\n\nThe same logic covers spare parts, fixtures built for a single machine, and product variants that change from order to order. A revision between two batches costs a new file, not a new mould.\n\nPast a few thousand identical parts that will not change, injection moulding is cheaper per piece. When that is the case, we say so early.\n\nAdd every file to one quote: https://quote.3descu.com\n\n#3DPrinting #MassCustomisation #AdditiveManufacturing #ProductDevelopment",
+    "media_type": "image",
+    "media": [
+      "gfx/45/IMG_4741.jpg"
+    ],
+    "alt": [
+      "Small 3D printed parts laid out on a dark build plate under a single light."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-tue-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-12T10:30:00.000Z",
+    "local": "2027-01-12 11:30 Europe/Berlin",
+    "caption": "960+ parts, and no two printed from the same file.\n\nOne project on our floor was a set of more than 960 unique parts, each between 1.5 and 5 cm, each printed from its own file. No mould, no tooling, no minimum batch per design.\n\nThis is where printing beats every other process. A mould pays off when thousands of identical parts follow it. When every part is different, tooling never pays back, and a print farm can run hundreds of different files in parallel.\n\nThe same logic covers spare parts, fixtures built for a single machine, and product variants that change from order to order. A revision between two batches costs a new file, not a new mould.\n\nPast a few thousand identical parts that will not change, injection moulding is cheaper per piece. When that is the case, we say so early.\n\nAdd every file to one quote: link in bio.\n\n#3dprinting #masscustomisation #additivemanufacturing #productdevelopment #manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/IMG_4741.jpg"
+    ],
+    "alt": [
+      "Small 3D printed parts laid out on a dark build plate under a single light."
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-wed-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-13T10:00:00.000Z",
+    "local": "2027-01-13 11:00 Europe/Berlin",
+    "caption": "A price on your phone, between meetings.\n\nThe instant quote works on a phone: add the file, pick the material, read the price and the delivery date.\n\nUpload a file and the price appears in under a minute. No account. Nothing is charged before you accept the offer.\n\nInstant quote: https://quote.3descu.com/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w49-fri\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/e2-phone.jpg"
+    ],
+    "alt": [
+      "Dark 3Descu brand card with the heading \"A price between meetings.\" and the line \"Add the file, pick the material, read the price and the delivery date.\""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-wed-instagram",
+    "channel": "instagram",
+    "mode": "auto",
+    "publish_at": "2027-01-13T10:30:00.000Z",
+    "local": "2027-01-13 11:30 Europe/Berlin",
+    "caption": "A price on your phone, between meetings.\n\nThe instant quote works on a phone: add the file, pick the material, read the price and the delivery date.\n\nUpload a file and the price appears in under a minute. No account. Nothing is charged before you accept the offer.\n\nInstant quote: link in bio.\n\n#3dprinting #additivemanufacturing #engineering #prototyping #manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/e2-phone.jpg"
+    ],
+    "alt": [
+      "Dark 3Descu brand card with the heading \"A price between meetings.\" and the line \"Add the file, pick the material, read the price and the delivery date.\""
+    ],
+    "draft": false
+  },
+  {
+    "id": "q4w2-thu-facebook",
+    "channel": "facebook",
+    "mode": "auto",
+    "publish_at": "2027-01-14T10:00:00.000Z",
+    "local": "2027-01-14 11:00 Europe/Berlin",
+    "caption": "What you can see after you order.\n\nThe quote is saved with its own number, so it can be reopened or forwarded internally. The order portal shows the current stage and the full configuration as quoted, with a thread to the person handling it.\n\nPhotos of the actual part on request, a dimensional QC report on request, and the tracking number in the portal and by email when the parcel leaves.\n\nWhat happens after you order: https://quote.3descu.com/how-it-works/?utm_source=facebook&utm_medium=social&utm_campaign=q4_2026&utm_content=q4w49-thu\n\n#3DPrinting #Manufacturing",
+    "media_type": "image",
+    "media": [
+      "gfx/45/0003.jpg"
+    ],
+    "alt": [
+      "Three enclosed 3D printers close together on a shelf."
+    ],
+    "draft": false
   }
 ]
