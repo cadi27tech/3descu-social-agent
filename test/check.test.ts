@@ -22,11 +22,12 @@ const rows = parse(readFileSync('data/calendar-q4-2026.csv'), { columns: true, b
 const committed = JSON.parse(readFileSync('data/schedule.json', 'utf8')) as Entry[];
 
 test('calendar parse: 230 rows in, drafts excluded, committed schedule is current', () => {
-  assert.equal(rows.length, 230);
+  // 230 planned rows + 25 copies (8 Dec): posts missed on the dead Meta token, re-slotted on new dates
+  assert.equal(rows.length, 255);
   const drafts = rows.filter((r) => r.Draft === 'TRUE').length;
   assert.equal(drafts, 4);
   const built = buildSchedule(rows);
-  assert.equal(built.length, 230 - drafts);
+  assert.equal(built.length, 255 - drafts);
   assert.ok(built.every((e) => e.draft === false));
   assert.deepEqual(committed, built, 'data/schedule.json is stale or hand-edited: run npm run build:schedule');
   assert.equal(new Set(committed.map((e) => e.id)).size, committed.length, 'ids unique');
@@ -60,7 +61,8 @@ test('every ISO week has at least 3 facebook, 3 instagram feed, 1 story', () => 
     if (e.channel === 'facebook' || e.channel === 'instagram' || e.channel === 'story') w[e.channel]++;
     weeks.set(k, w);
   }
-  assert.equal(weeks.size, 14, [...weeks.keys()].join(' ')); // 2026-W40 .. 2026-W53
+  // 2026-W40 .. 2026-W53, plus 2027-W1 and W2: the posts missed on the dead token (25 Nov - 7 Dec) moved there on 8 Dec
+  assert.equal(weeks.size, 16, [...weeks.keys()].join(' '));
   for (const [k, w] of weeks) {
     assert.ok(w.facebook >= 3, `${k} facebook ${w.facebook}`);
     assert.ok(w.instagram >= 3, `${k} instagram ${w.instagram}`);
@@ -224,7 +226,7 @@ test('card payments posts: 10 posts, no card-cost wording, one post per channel 
 const EXPLAINERS = committed.filter((e) => e.media.some((m) => m.startsWith('video/explainer-')));
 
 test('explainer video posts: 20 reels, clean links, files present, no other post on the channel within 4 hours', () => {
-  assert.equal(EXPLAINERS.length, 20);
+  assert.equal(EXPLAINERS.length, 24); // 20 planned + 4 re-slotted copies of missed reels (8 Dec)
   assert.equal(new Set(EXPLAINERS.map((e) => e.media[0])).size, 10, 'ten different videos');
   for (const e of EXPLAINERS) {
     assert.equal(e.media_type, 'reel', e.id);
