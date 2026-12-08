@@ -739,6 +739,14 @@
       "18190373050412794"
     ]
   },
+  "q4w48-fri-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-fri-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
   "q4w48-mon-facebook": {
     "status": "published",
     "at": "2026-11-23T11:00:17.824Z",
@@ -753,6 +761,22 @@
       "18119441198169209"
     ]
   },
+  "q4w48-sat-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-sat-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-thu-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-thu-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
   "q4w48-tue-facebook": {
     "status": "published",
     "at": "2026-11-24T11:00:23.704Z",
@@ -765,6 +789,77 @@
     "at": "2026-11-24T11:30:24.339Z",
     "ids": [
       "18125779324904392"
+    ]
+  },
+  "q4w48-wed-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-wed-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w48-wed-story": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-fri-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-fri-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-mon-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-mon-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-sat-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-sat-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-thu-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-thu-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-tue-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-tue-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-wed-facebook": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-wed-instagram": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w49-wed-story": {
+    "status": "missed",
+    "at": "2026-12-08T11:00:20.573Z"
+  },
+  "q4w50-tue-facebook": {
+    "status": "published",
+    "at": "2026-12-08T11:00:27.208Z",
+    "ids": [
+      "111288741805859_1146938438245718"
     ]
   }
 }
